@@ -3,7 +3,7 @@
 
 Although cTiVo should be easy to approach and use, it is also intended to be very configurable, letting the user set things up just the way they want.
 
-The two most important configuration parameters are on top of the screen: the video format to create and the Download Directory location where to store the resulting videos. The [Video Formats](Video-Formats.md) decision is complicated, so we've created a [separate page](Video-Formats.md) for it.
+The two most important configuration parameters are on top of the screen: the video format to create and the Download Directory location where to store the resulting videos. The [Video Formats](Video-Formats) decision is complicated, so we've created a [separate page](Video-Formats) for it.
 
 ## Options
 
@@ -17,7 +17,7 @@ These are grouped in two main groups: the Recording/Metadata handling options wh
 These are options that affect the individual downloads. Each of these can also be set/changed for each individual download or subscription
 - **Skip Commercials** means after downloading, run a program called "comskip" that attempts to remove commercials from your shows. This process is dependent on a wide variety of parameters, so some find this a great feature, some find it frustrating as it may miss some commercials or even delete program material accidentally. Note that the current version of comskip can also fail entirely on certain recordings; when this happens, cTiVo will provide an alert, but continue other processing of the download. Note also that skipping commercials can only be done with the "mencoder" encoder. More information at [comskip's website](http://www.kaashoek.com/comskip).
 - **Mark Commercials** still uses comskip, but will instead add chapter information to your shows, so that you can easily skip over commercials in your player. Thus if comskip makes a mistake, you can simply back up. Also, marking commercials can be done in conjunction with any encoder, as long as output file type is MPEG-compatible (.MPG, .MP4, .MOV, or .M4V). Enabling this option will automatically disable Skip Commercials and vice-versa.
-- **Add to iTunes When Complete** will launch iTunes and add the video and its metadata to your library. See [Subscriptions](Subscriptions.md) for more information.
+- **Add to iTunes When Complete** will launch iTunes and add the video and its metadata to your library. See [Subscriptions](Subscriptions) for more information.
 ### Metadata Handling Preferences
 
 Metadata is the information that TiVo provides about the video, such as Series name, episode number, recording date, etc. cTiVo can deliver that information in a variety of ways depending on what you would like to then do with it. Again, each of these can be set/changed for each individual download or subscription.
@@ -41,7 +41,7 @@ These are in addition to the ones that are also in the Options menu above.
 - **Log Level** controls how much information is written to the system log file. This would primarily used to provide debugging information in the case of a problem of operation.
 - **Delete file after copying into iTunes** If you have enabled "Add to iTunes When Completed", and iTunes is set to copy files into its own directory, then cTiVo will normally delete the duplicate file unless you clear this option.
 - **Use cTiVo logo for video file** cTiVo can attach an image to represent the video file. Normally a random frame near the beginning of the program is chosen; if you'd like all your TiVo video files to have the same icon, you can set this setting.
-- **Get artwork from TheTVDB** will attempt to download episode-specific images chosen by fans on TheTVDB website for the shows you are downloading. If you'd rather use series or season-specific artwork, see [Advanced Topics](Advanced-Topics.md#Artwork).
+- **Get artwork from TheTVDB** will attempt to download episode-specific images chosen by fans on TheTVDB website for the shows you are downloading. If you'd rather use series or season-specific artwork, see [Advanced Topics](Advanced-Topics#wiki-artwork).
 ## Available Columns
 
 By right-clicking onto the column headers of the three tables, you can hide or show any information you like. Clicking on a column header will sort the table by that column.  Here's a list of the available columns:
