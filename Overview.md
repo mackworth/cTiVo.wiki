@@ -1,4 +1,3 @@
-#Overview
 ## An overview of cTiVo operation and controls
 
 In this document, we describe the following parts of cTiVo operation:
@@ -7,6 +6,7 @@ In this document, we describe the following parts of cTiVo operation:
 - [Clicking Away](#clicking-away)
 - [Menu Items](#menu-items)
 
+<a id="normal-use"></a>
 ## Normal use
 
 First you need to give cTiVo permission to talk to your TiVos; see our [Installation](Installation.md) instructions.
@@ -18,6 +18,7 @@ To use, just drag one or more shows from the top table to either the download or
 Shows will start downloading immediately; although as the shows are quite large, it can take 30-50 minutes per hour of programs downloaded. You will see a progress bar ticking away as it goes through its download/encoding stages. Note that you don't have to leave the window open; you can close it entirely, and cTiVo will keep running in the background. Just use the menu item Window>Main Window to restore the window.
 
 ![](cTivoScreen.png)
+<a id="controls-and-buttons"></a>
 ## Controls and Buttons
 
 - **!TiVo Name/Filter TiVo**: In the upper left corner is the name of your TiVo, or if you have more than one, a list of them. The default is to display all shows from all TiVos, but if you wish to see only one at a time, you can select it here. This control shows the number of shows available on this TiVo.
@@ -27,6 +28,7 @@ Shows will start downloading immediately; although as the shows are quite large,
 - **Subscribe** and **Download** (or **Add to Queue**) buttons: do the same as dragging the shows to the respective table. Just select one or more shows and click the button.
 - **Remove from Queue** and **Unsubscribe** buttons: remove downloads or subscriptions from their respective tables. You can also use Cmd-Delete to do the same, or just drag to the trash.
 
+<a id="clicking-away"></a>
 ## Clicking away
 
 - Double-clicking on a show in the Now Playing list at the top will open a drawer giving you more information about that show.
@@ -37,6 +39,7 @@ Shows will start downloading immediately; although as the shows are quite large,
 - Right-clicking on any column header will let you configure which information is available. You can also drag the dividers to control width of any column.
 - Hovering over any control will give you a tool-tip with more information on that item. Hovering over any field that is too narrow to read will give you the rest of that text.
 
+<a id="menu-items"></a>
 ## Menu Items
 
 ![](cTiVoFileMenu.png)
