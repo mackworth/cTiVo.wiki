@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ### How do I get "The Daily Show" onto my iPhone automatically?  
-See [Subscriptions]()
+See [Subscriptions](Subscriptions)
 ### I have questions about my TiVo.  
 Well, cTiVo is designed to get shows from your TiVo to your Mac. If you have questions about your TiVo that TiVo Support can't handle, we highly recommend the [TiVo Community forum](http://TiVocommunity.com/TiVo-vb/index.php).
 ###I have shows on my TiVo that are not listed on cTiVo!
@@ -11,9 +11,9 @@ You have the option to pause the queue, either automatically in Preferences or m
 ###I managed to hide the Show Description drawer.
 To show the show description drawer, double-click on any show.
 ###I chose video format XYZ, and Quicktime will not play my video.
-Some formats are not intended for playing on your computer, and Quicktime is unable to play them. See the [Video Formats](Video-Formats.md) page for more information.
+Some formats are not intended for playing on your computer, and Quicktime is unable to play them. See the [Video Formats](Video-Formats) page for more information.
 ###I want a different option on the encoding.
-   See Edit Video Formats in [Advanced Topics](Advanced-Topics.md) 
+   See Edit Video Formats in [Advanced Topics](Advanced-Topics) 
 ###What does the column "Tivo Status" mean?
 These are the icons displayed by TiVo on its NowPlaying status along with a couple we've added for clarity. 
 <table>
