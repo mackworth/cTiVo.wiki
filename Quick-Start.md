@@ -20,7 +20,7 @@ cTiVo is intended to be very easy to get going, but it has a lot of configuratio
 
 If you would like more information, check out the other documents:
 - [Installation](installation)
-- [Configuration](http://configuration)
+- [Configuration](Configuration)
 - [Subscriptions](Subscriptions)
 - [Video Formats](Video-Formats)
 - [Advanced Topics](Advanced-Topics)
