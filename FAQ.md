@@ -17,15 +17,15 @@ Some formats are not intended for playing on your computer, and Quicktime is una
 ###What does the column "Tivo Status" mean?
 These are the icons displayed by TiVo on its NowPlaying status along with a couple we've added for clarity. 
 <table>
-    <tr> <td>![](../tree/master/cTiVo/in-progress-recording.png)</td><td>Recording Now</td></tr>
-    <tr> <td>![](../cTiVo/save-until-i-delete-recording.png)</td><td>Save until Deleted</td></tr>
-    <tr> <td>![](../cTiVo/recent-recording.png)</td><td>Recently recorded `*`</td></tr>
-    <tr> <td>![](../cTiVo/expires-soon-recording.png)</td><td>Expires Soon</td></tr>
-    <tr> <td>![](../cTiVo/expired-recording.png)</td><td>Expired</td></tr>
-    <tr> <td>![](../cTiVo/deleted.png)</td><td>Deleted at TiVo `*`</td></tr>
-    <tr> <td>![](../cTiVo/suggestion-recording.png)</td><td>TiVo Suggestion</td></tr>
-    <tr> <td>![](../cTiVo/copyright.png)</td><td>Copying prevented `*`</td></tr>
-    <tr> <td>![](../cTiVo/questionmark.png)</td><td>Status Not Loaded Yet `*` </td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/in-progress-recording.png" /></td><td>Recording Now</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/save-until-i-delete-recording.png" /></td><td>Save until Deleted</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/recent-recording.png" /></td><td>Recently recorded `*`</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/expires-soon-recording.png" /></td><td>Expires Soon</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/expired-recording.png" /></td><td>Expired</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/deleted.png" /></td><td>Deleted at TiVo `*`</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/suggestion-recording.png" /></td><td>TiVo Suggestion</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/copyright.png" /></td><td>Copying prevented `*`</td></tr>
+    <tr> <td><img src="https://raw.github.com/dscottbuch/cTiVo/master/cTiVo/questionmark.png" /></td><td>Status Not Loaded Yet `*` </td></tr>
 </table>
 
 `*` = Ones we've added 
