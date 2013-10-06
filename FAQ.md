@@ -17,7 +17,7 @@ Some formats are not intended for playing on your computer, and Quicktime is una
 ###What does the column "Tivo Status" mean?
 These are the icons displayed by TiVo on its NowPlaying status along with a couple we've added for clarity. 
 <table>
-    <tr> <td>![](../cTiVo/in-progress-recording.png)</td><td>Recording Now</td></tr>
+    <tr> <td>![](../tree/master/cTiVo/in-progress-recording.png)</td><td>Recording Now</td></tr>
     <tr> <td>![](../cTiVo/save-until-i-delete-recording.png)</td><td>Save until Deleted</td></tr>
     <tr> <td>![](../cTiVo/recent-recording.png)</td><td>Recently recorded `*`</td></tr>
     <tr> <td>![](../cTiVo/expires-soon-recording.png)</td><td>Expires Soon</td></tr>
