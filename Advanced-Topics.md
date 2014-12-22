@@ -29,6 +29,7 @@ If you want to press ahead, your steps are:
     1) Tell cTiVo those ports.
 
 So as an example, if your external router address is 12.34.45.56 and you want to use ports 3000 and 3001 for your remote TiVo access and your local addresses are in the form of 192.168.1.xx and you want to assign 192.168.1.10 for your TiVo, then you would:
+
     1) Tell DHCP to start assigning addresses at 192.168.1.11
     1) Tell your TiVo to use fixed IP Address 192.168.1.10
     1) Tell your router to map external port 3000 to 192.168.1.10:80, and port 3001 to 192.168.1.11:443
