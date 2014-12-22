@@ -19,7 +19,24 @@ Normally, cTiVo discovers TiVos on the local network automatically using a netwo
 
 ![](cTiVoManualTivosScreen.png)
 
-Interestingly, you may also be able to use cTiVo remotely, although this can take considerable network ability and patience.  Patience both in the sense of trial and error as well as in the upload bandwidth available on your connection to the Internet. You will need to set your router to pass external accesses to your main IP address through to your TiVo. As you may be doing this for other devices as well, we also let you adjust the ports cTiVo uses to match whatever port mapping you're doing in your router.  If you didn't understand this paragraph so far, then you probably shouldn't be doing this. Note that whether this violates your terms of service with your cable company, TiVo Inc, your internet provider, any random film studio in Hollywood, or anybody else is entirely up to you. 
+Interestingly, you may also be able to use cTiVo remotely, although this can take considerable network ability and patience.  Patience both in the sense of trial and error as well as in the upload bandwidth available on your connection to the Internet. You will need to set your router to pass external accesses on certain ports to your main IP address through to your TiVo. As you may be doing this for other devices as well, we also let you adjust the ports cTiVo uses to match whatever port mapping you're doing in your router.  If you didn't understand this paragraph so far, then you probably shouldn't be doing this. 
+
+If you want to press ahead, your steps are: 
+
+1 Configure your DHCP to reserve a fixed address for your TiVo.
+1 Set up your TiVo to use that address.
+1 Configure your router to map two external ports to your TiVo.
+1 Tell cTiVo those ports.
+
+So as an example, if your external router address is 12.34.45.56 and you want to use ports 3000 and 3001 for your remote TiVo access and your local addresses are in the form of 192.168.1.xx and you want to assign 192.168.1.10 for your TiVo, then you would:
+1 Tell DHCP to start assigning addresses at 192.168.1.11
+1 Tell your TiVo to use fixed IP Address 192.168.1.10
+1 Tell your router to map external port 3000 to 192.168.1.10:80, and port 3001 to 192.168.1.11:443
+1 Tell cTiVo to create a Manual TiVo named Remote using an IP address of 12.34.45.56, Port:3000 and PortSSL:3001
+
+As should be obvious, this is not for the faint-hearted. Each of these steps requires finding and using some rather arcane UIs, and if done incorrectly, can disable your Internet or TiVo access.
+
+Note also that whether this violates your terms of service with your cable company, TiVo, Inc, your internet provider, any random film studio in Hollywood, or anybody else is also entirely up to you. 
 
 <a id="edit=formats"></a>
 # Edit Formats
