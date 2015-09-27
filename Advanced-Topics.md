@@ -32,7 +32,7 @@ So as an example, if your external router address is 12.34.45.56 and you want to
 
     1) Tell DHCP to start assigning addresses at 192.168.1.11
     1) Tell your TiVo to use fixed IP Address 192.168.1.10
-    1) Tell your router to map external port 3000 to 192.168.1.10:80, and port 3001 to 192.168.1.11:443
+    1) Tell your router to map external port 3000 to 192.168.1.10:80, and port 3001 to 192.168.1.10:443
     1) Tell cTiVo to create a Manual TiVo named Remote using an IP address of 12.34.45.56, Port:3000 and PortSSL:3001
 
 As should be obvious, this is not for the faint-hearted. Each of these steps requires finding and using some rather arcane UIs, and if done incorrectly, can disable your Internet or TiVo access.
