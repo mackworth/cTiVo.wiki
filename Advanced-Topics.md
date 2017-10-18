@@ -46,7 +46,7 @@ Especiallly if you use these facilities, consider giving back to theTVDB and the
 
 Normally, cTiVo discovers TiVos on the local network automatically using a network technology called BonJour. Normally this will work fine, but if you need to enter a TiVo address manually or wish to access your TiVos remotely, you'll need to enter their information here. Simply use the Edit>Edit Manual TiVos menu item. This will show any TiVos you've previously seen or entered. Use the + button to add a new one, or the - button to delete one. If you'd like to temporarily delete one, just uncheck the "Enabled" button. You can get the TiVo's current local IP address from its Networks and Settings screen, although this may change over time, especially when your TiVo is restarted. For the local network, you should always use the ports provided (80/443/1413)
 
-![](cTiVoManualTivosScreen.png)
+![](images/cTiVoManualTivosScreen.png)
 
 Interestingly, you may also be able to use cTiVo remotely, although this can take considerable network ability and patience.  Patience both in the sense of trial and error as well as in the upload bandwidth available on your connection to the Internet. You will need to set your router to pass external accesses on certain ports on your main IP address through to your TiVo. As you may be doing this for other devices as well, we also let you adjust the ports cTiVo uses to match whatever port mapping you're doing in your router.  If you didn't understand this paragraph so far, then you probably shouldn't be doing this.
 
@@ -78,7 +78,7 @@ Note that whether this violates your terms of service with your cable company, T
 # Edit Channels
 
 With the transition to H.264 by many cable companies, TiVo requires the use of Transport Stream to download an H.264 video. While Transport Stream can also be used for MPEG2 videos, this seems to be less reliable. Thus cTiVo tracks which channels seem to require H.264. While this process is automatic, this screen allows you to see what's happening and control it if desired.  These channels will get filled in as you download shows, based on whether or we see the characteristic failure of H.264 over Progressive Stream of no video, just audio in the downloaded file.
-![](cTiVoChannelsScreen.png)
+![](images/cTiVoChannelsScreen.png)
 
 First, you can simply turn on Transport Stream for all downloads with the control at the top.
 
@@ -94,7 +94,7 @@ If you'd like us to check all your channels, then click on Test All Channels. Th
 
 If you'd like to configure a different video encoder, or provide different parameters to the built-in ones than we have configured, then you can use the Edit>Edit Formats menu item. This gives you a screen where you can configure a new encoder format, or use an existing format as a template. 
 
-![](cTiVosFormatsScreen.png)
+![](images/cTiVosFormatsScreen.png)
 
 - Start by selecting the closest format from the Formats pulldown.
 - If it's a built-in format (or you wish to have two versions of your own format), Duplicate it to create a new one that you will modify with your new parameters. You cannot edit a built-in format without duplicating it. You could create one from scratch with New, but it's probably easier to modify an existing one in most cases. Obviously, if you no longer want a user-defined format, you can Delete it here as well.
@@ -163,7 +163,7 @@ If you are debugging a format, you can use the advance preferences to increase t
 
 There are a few preferences that are intended for debugging purposes or for very advanced users only. These are hidden, but can be activated by holding down the Option key while pulling down the cTiVo menu and selecting Adv Preferences (alternatively Option-Cmd-Comma). 
 
-![](cTivoAdvancedPreferencesScreen.png)
+![](images/cTivoAdvancedPreferencesScreen.png)
 
 ### Debug Levels
 
