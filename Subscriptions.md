@@ -1,10 +1,11 @@
+# Subscriptions
 ## How to set up and configure subscriptions in cTiVo
 
 One of the main features of cTiVo is the ability to subscribe to a series. Subscribing means that all episode of that series will be automatically downloaded for your convenience, even copied onto your phone for later viewing.
 
 ## Creating a subscription
 
-The simplest way to create a subscription, just set cTivo's options the way you like them, and then just drag any episode of the series from either the show table or download table into the subscription table. cTiVo will create a subscription, and look for any episodes of that series in the show list after the one you dragged. More importantly, whenever cTiVo is running, it will download any further episodes using those options. Although cTiVo will obviously not download any shows when it is not running, when it next runs, it will find any shows it has not previously downloaded.
+The simplest way to create a subscription, just set cTiVo's options the way you like them, and then just drag any episode of the series from either the show table or download table into the subscription table. cTiVo will create a subscription, and look for any episodes of that series in the show list after the one you dragged. More importantly, whenever cTiVo is running, it will download any further episodes using those options. Although cTiVo will obviously not download any shows when it is not running, when it next runs, it will find any shows it has not previously downloaded.
 
 Note that video files are enormous (HD files are about 5-7GB per hour), and you will need to be careful about not running out of disk space. You'll need at least twice the space of the largest individual file. On the other hand, after downloading and converting, they might only be 1GB per hour.
 
@@ -12,7 +13,7 @@ With 2.1, subscriptions now operate correctly across multiple TiVos. We use the 
 
 ## Manual subscriptions
 
-You can also enter the name of a series without having a sample episode. Just go to Edit>New Manual Subscription (Cmd-N) and type the name of the series. This also allows you to match multiple series. So if you like House Hunters International as well as House Hunters, you can just put in House Hunters and any show with that exact text in its series name will be recorded. As an interesting option, you can simply enter ALL here to subscribe to all shows recorded by your TiVo. Finally, if you know what "regular expressions" means, and wish to control your subscriptions beyond this simple description, see [Advanced Subscriptions](Advanced-Topics#wiki-advanced-subscriptions)
+You can also enter the name of a series without having a sample episode. Just go to Edit>New Manual Subscription (Cmd-N) and type the name of the series. This also allows you to match multiple series. So if you like House Hunters International as well as House Hunters, you can just put in House Hunters and any show with that exact text in its series name will be recorded. As an interesting option, you can simply enter ALL here to subscribe to all shows recorded by your TiVo. Finally, if you know what "regular expressions" means, and wish to control your subscriptions beyond this simple description, see [Advanced Subscriptions](AdvancedTopics#Advanced_Subscriptions)
 
 ## Limiting subscriptions
 
