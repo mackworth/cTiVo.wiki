@@ -1,8 +1,8 @@
-**cTiVo** is a free Mac application to download shows from your TiVo and convert them to many popular formats and devices. Its goal is to be extremely simple to set up and use, taking full advantage of the MacOS, but very flexible. 
+**cTiVo** is a free Mac application to download shows from your TiVo and convert them to many popular formats and devices. Its goal is to be extremely simple to set up and use, taking full advantage of MacOS, but very flexible. 
 
 cTiVo provides complete hands-off operation: once you choose or subscribe to your shows, everything else is automated. For example, after you've set it up, every morning, you will find all your favorite shows from your TiVos loaded onto your iPhone or iPad. And although using cTiVo is very easy, you also have complete control over what it does.
 
-cTiVo was inspired by the great work done on iTiVo, but written in Cocoa/Objective C for better performance and  compatibility.
+cTiVo was inspired by the great work done on iTiVo, but written in Cocoa/Objective C for better performance and compatibility.
 
 ## Automatic Download and Conversions
   * Auto-discovery of all your TiVos (using Bonjour).
@@ -74,7 +74,7 @@ Download the [cTiVo application](https://github.com/dscottbuch/cTiVo/releases), 
 
 ## Documentation:
 
-  * [How t* get cTiVo running quickly](Quick-Start)
+  * [How to get cTiVo running quickly](Quick-Start)
   * [Quick overview of cTiVo for iTiVo users](iTiVo-Users)
   * [Overview of Using cTivo](Overview)
   * [How to install cTiVo](Installation)
