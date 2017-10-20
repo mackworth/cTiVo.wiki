@@ -1,11 +1,11 @@
 # Frequently Asked Questions
 
 ### How do I get "The Daily Show" onto my iPhone automatically?  
-See [Subscriptions](Subscriptions))
+See [Subscriptions](Subscriptions)
 ### I use Plex; how do I get files into the right directory?
 If you go into Advanced Preferences (Cmd-Opt-Comma), and pull down the Keyword menu, and select Plex Folders, you should get what you want.
 ### I have questions about my TiVo.
-Well, cTiVo is designed to get shows from your TiVo to your Mac. If you have questions about your TiVo that TiVo Support can't handle, we highly recommend the [TiVo Community forum](http://TiVocommunity.com/TiVo-vb/index.php).
+Well, cTiVo is designed to get shows from your TiVo to your Mac. If you have questions about your TiVo that TiVo Support can't handle, we highly recommend the [TiVo Community forum](http://TiVocommunity.com/).
 ### I have shows on my TiVo that are not listed on cTiVo!
 Certain shows and certain channels can be marked by your cable provider as 'copy-protected'. Your TiVo will not let any show marked as copy-protected be downloaded. Premium Channels (like HBO) are always marked this way. Some regular cable channels also do this. The only ones that are not allowed to be marked copy-protected are the over-the-air networks. cTiVo lets you either show or hide copy-protected programs (Options>Show Protected Shows), but you still can't download the show. If you think too many of your shows are marked, complain to your cable company.
 ### cTiVo says "Paused" in big red letters, and nothing is happening.
