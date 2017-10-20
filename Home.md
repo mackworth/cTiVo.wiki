@@ -72,16 +72,16 @@ Download the [cTiVo application](https://github.com/dscottbuch/cTiVo/releases), 
 
 ## Documentation:
 
-[How to get cTiVo running quickly](Quick-Start)
-[Quick overview of cTiVo for iTiVo users](iTiVo-Users)
-[Overview of Using cTivo](Overview)
-[How to install cTiVo](Installation)
-[How to configure cTiVo ](Configuration)
-[How to set up and configure subscriptions in cTiVo](Subscriptions)
-[Frequently Asked Questions](FAQ)
-[User-contributed alternative video formats](Alternative-Formats)
-[Q and A on different video formats](Video-Formats)
-[Other Advanced Topics](Advanced-Topics)
+-[How to get cTiVo running quickly](Quick-Start)
+-[Quick overview of cTiVo for iTiVo users](iTiVo-Users)
+-[Overview of Using cTivo](Overview)
+-[How to install cTiVo](Installation)
+-[How to configure cTiVo ](Configuration)
+-[How to set up and configure subscriptions in cTiVo](Subscriptions)
+-[Frequently Asked Questions](FAQ)
+-[User-contributed alternative video formats](Alternative-Formats)
+-[Q and A on different video formats](Video-Formats)
+-[Other Advanced Topics](Advanced-Topics)
 
 cTiVo is fully compatible with OS X High Sierra (10.13) back through Mavericks (10.9); not compatible with Snow Leopard (10.6) or earlier. In addition, we provide a special version (cTiVo-10.7) for use with 10.7 and 10.8, but support is limited.
 
