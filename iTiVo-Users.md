@@ -5,7 +5,7 @@ cTiVo is inspired by the great work done on iTiVo, but completely rewritten in C
 
 cTiVo is meant to be an easy replacement for iTiVo. The user interface is very similiar; the options are quite parallel. In fact, when you first run cTiVo, it will pick up most of your preferences from iTiVo, such as your Media Access Key, your iTunes preferences, your preferred format choice, even your subscriptions.
 
-So, just [download the cTiVo application](https://code.google.com/p/ctivo/downloads/list), drag it to your Applications folder, and run it. If you've been running iTiVo, you shouldn't even need to do any setup. 
+So, just [download the cTiVo application](https://github.com/dscottbuch/ctivo/releases), drag it to your Applications folder, and run it. If you've been running iTiVo, you shouldn't even need to do any setup. 
 
 - - -
 
@@ -31,7 +31,7 @@ So, just [download the cTiVo application](https://code.google.com/p/ctivo/downlo
 - Simultaneous downloading from multiple TiVos.
 - Much more parallel processing, such as downloading next show while encoding current one.
 - User-definable ports for TiVos; allows advanced users to access TiVo shows remotely (requires network reconfiguration).
-- Fully compatible with OS X Mountain Lion (10.8) and Lion(10.7).
+- Fully compatible with recent Mac OS's.
 
 ### More control over downloads
 

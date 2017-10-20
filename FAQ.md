@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ### How do I get "The Daily Show" onto my iPhone automatically?  
-See [Subscriptions)
+See [Subscriptions](Subscriptions))
 ### I use Plex; how do I get files into the right directory?
 If you go into Advanced Preferences (Cmd-Opt-Comma), and pull down the Keyword menu, and select Plex Folders, you should get what you want.
 ### I have questions about my TiVo.
@@ -13,9 +13,9 @@ You have the option to pause the queue, either automatically in Preferences or m
 ### I managed to hide the Show Description drawer.
 To show the show description drawer, double-click on any show.
 ### I chose video format XYZ, and Quicktime will not play my video.
-Some formats are not intended for playing on your computer, and Quicktime is unable to play them. See the [Video FormatsVideo-Formats) page for more information.
+Some formats are not intended for playing on your computer, and Quicktime is unable to play them. See the [Video Formats](Video-Formats) page for more information.
 ### I want a different option on the encoding.
-   See Edit Video Formats in [Advanced TopicsAdvanced-Topics) 
+   See Edit Video Formats in [Advanced Topics](Advanced-Topics) 
 ### What does the column "Tivo Status" mean?
 These are the icons displayed by TiVo on its NowPlaying status along with a couple we've added for clarity. 
 <table>

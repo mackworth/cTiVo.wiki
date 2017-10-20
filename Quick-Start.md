@@ -1,7 +1,7 @@
 # Quick Start
 ## How to get cTiVo running quickly
 
-Note: this page assumes you are familiar with TiVo and how to set up software. If you need more detailed instructions, please see [Installationinstallation), or the references below. Or see the special instructions for [iTiVo usersiTiVo-Users).
+Note: this page assumes you are familiar with TiVo and how to set up software. If you need more detailed instructions, please see [Installation](Installation), or the references below. Or see the special instructions for [iTiVo users](iTiVo-Users).
 
 cTiVo is intended to be very easy to get going, but it has a lot of configuration options if you choose to take advantage of them.  
 
@@ -20,8 +20,8 @@ cTiVo is intended to be very easy to get going, but it has a lot of configuratio
 ## Further reading
 
 If you would like more information, check out the other documents:
-- [InstallationInstallation)
-- [ConfigurationConfiguration)
-- [SubscriptionsSubscriptions)
-- [Video FormatsVideo-Formats)
-- [Advanced TopicsAdvanced-Topics)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Subscriptions](Subscriptions)
+- [Video Formats](Video-Formats)
+- [Advanced Topics](Advanced-Topics)
