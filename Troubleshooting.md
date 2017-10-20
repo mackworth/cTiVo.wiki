@@ -58,4 +58,4 @@ As an aside, if you're diagnosing a problem during, holding down Control and Opt
 
 # Crashlytics
 
-In order to provide better support, if cTiVo crashes, it will log information about where in the program it occurred back to the developers via Crashlytics server. If you do not wish this to happen, you may opt out in the Advanced Preferences screen [Advanced Topics](../Advanced-Topics.md#advanced-settings).
+In order to provide better support, if cTiVo crashes, it will log information about where in the program it occurred back to the developers via Crashlytics server. If you do not wish this to happen, you may opt out in the Advanced Preferences screen [Advanced TopicsAdvanced-Topics.md#advanced-settings).
