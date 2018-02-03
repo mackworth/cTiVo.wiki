@@ -28,13 +28,12 @@ These are options that affect the individual downloads. Each of these can also b
 - **Skip Commercials** means after downloading, run a program called "comskip" that attempts to remove commercials from your shows. This process is dependent on a wide variety of parameters, so some find this a great feature, some find it frustrating as it may miss some commercials or even delete program material accidentally. Note that comskip can also fail entirely on certain recordings; when this happens, cTiVo will provide an alert, but continue other processing of the download. Note also that skipping commercials can only be done with the ffmpeg or mencoder encoders, and the menu item will disappear if you've selected an incompatible Format. More information at [comskip's website](http://www.kaashoek.com/comskip).
 - **Mark Commercials** still uses comskip, but will instead add chapter information to your shows, so that you can easily skip over commercials in your player. Thus if comskip makes a mistake, you can simply back up. Also, marking commercials can be done in conjunction with any encoder, as long as output file type is MPEG-compatible (.MPG, .MP4, .MOV, or .M4V). Enabling this option will automatically disable Skip Commercials, and vice-versa.
 - **Export Captions**  extracts any captions or subtitles from the video file before encoding and stores them in a standard .SRT format. If the output file is MPEG-compatible, it will also store them inside the file for a viewer to use. 
-- **Add to iTunes When Complete** will launch iTunes and add the video and its metadata to your library. You can also have it [sync your devices](**Sync iTunes Devices**) after transferring a video.  See [Subscriptions](Subscriptions) for more information.
-
+- **Add to iTunes When Complete** will launch iTunes and add the video and its metadata to your library. You can also have it [sync your devices](sync-itunes-devices) after transferring a video.  See [Subscriptions](Subscriptions) for more information.
 
 
 ### Settings in Preferences screen
 
-![](Images/cTiVoPreferencesScreen.png)
+![](Images/cTiVoPreferenceScreen.png)
 
 In addition to replicating the ones from the Options menu above, you have these additional options. The left hand side has general program behavior, the right-hand side controls what happens during the downloads.
 
@@ -44,7 +43,7 @@ In addition to replicating the ones from the Options menu above, you have these 
 - **Warn if Quitting during download** is just a user preference. Some folks don't like warning messages when quitting. However, if you quit during a download or encoding, you will lose any work done on that download, and cTiVo will have to restart the job when it is next run. If you enable the warning, we will give you the option to finish the current job before then quitting.
 - **Drag to Select in Lists** MacOS has an inconsistency of what "click on a filename and then drag across multiple files" means.  This can either mean "drag the first file", or "select multiple files". Our default is the latter like the Finder, but that can make it difficult to drag individual files, so you can change it with this option. Note that double-click-drag will always select multiple files.
 - **Log Level** controls how much information is written to the system log file. This is primarily used to provide debugging information in the case of a problem of operation. You can see the resulting log files with Help>Show logs in Finder.
-- **Preferred Artwork** will attempt to download images from TiVo or theTVDB website for the shows you are downloading. For much more information on this,, see [Advanced Topics](Advanced-Topics.md#Artwork).
+- **Preferred Artwork** will attempt to download images from TiVo or theTVDB website for the shows you are downloading. For much more information on this, see [Advanced Topics](Advanced-Topics.md#Artwork).
 - **Scheduling** lets you set a period of time in the day to process your queue. As encoding video is very CPU-intensive, you might set up all your subscriptions/downloads, then all the processing could start at 1:00AM, and stop at 6AM. To avoid losing work, the currently downloading show will be completed after the stop time, but no further jobs will be started.
 - **Disable Sleep during downloads** does what it says. It will attempt to delay the Mac's sleeping until processing is complete. It is strongly recommended NOT to use this option while on battery power. Note that it will not override a "hard sleep", such as very low power, selecting Sleep from the menu, or closing the lid on a MacBook.
 - **Add captions to downloads**: See above.
