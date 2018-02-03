@@ -42,6 +42,11 @@ cTiVo was inspired by the great work done on iTiVo, but written in Cocoa/Objecti
   * Show/Hide copy-protected shows and TiVo suggestions.
   * Notifications when downloads complete.
 
+## 3.1 features
+  * Improved handling of Download and Temporary directories
+    - If either drive is not available, cTiVo will pause and ask for a new directory (rather than assuming default).
+  * Option for automatic deletion of shows after successful download
+  
 ## 3.0 features
 #### Artwork enhancements:
 
@@ -57,7 +62,7 @@ cTiVo was inspired by the great work done on iTiVo, but written in Cocoa/Objecti
   * Ability to "Delete Show from TiVo" (in Edit menu and contextual menu).*
   * Ability to "Stop Recording show from TiVo" (in Edit menu and contextual menu).*
 
-*Starred items require RPC, real-time functionality, only available on TiVo Premiere or later (so not Series 2, 3, HD, or HD XL)
+ \*Starred items require RPC, real-time functionality, only available on TiVo Premiere or later (so not Series 2, 3, HD, or HD XL)
 
 ## 2.5.0 features
 

@@ -1,7 +1,7 @@
 # Advanced Topics
 ## Configuration options designed for advanced users
 
-This document is to cover some interesting topics, but really for advanced users only  
+This document is to cover some interesting topics, but is really for advanced users only.
 
 - [Artwork](#artwork)
 - [Manual TiVos](#manual-tivos)
@@ -11,7 +11,8 @@ This document is to cover some interesting topics, but really for advanced users
 - [theTVDB](#thetvdb)
 - [Advanced Subscriptions ](#advanced-subscriptions)
 - [Filename Templates](#filename-templates)
-- [Hidden options](#hidden-options)
+- [Log Files](#log-files)
+- [Hidden Options](#hidden-options)
 
 # Artwork
 
@@ -94,7 +95,7 @@ If you'd like us to check all your channels, then click on Test All Channels. Th
 
 If you'd like to configure a different video encoder, or provide different parameters to the built-in ones than we have configured, then you can use the Edit>Edit Formats menu item. This gives you a screen where you can configure a new encoder format, or use an existing format as a template. 
 
-![](Images/cTiVosFormatsScreen.png)
+![](Images/cTiVoFormatsScreen.png)
 
 - Start by selecting the closest format from the Formats pulldown.
 - If it's a built-in format (or you wish to have two versions of your own format), Duplicate it to create a new one that you will modify with your new parameters. You cannot edit a built-in format without duplicating it. You could create one from scratch with New, but it's probably easier to modify an existing one in most cases. Obviously, if you no longer want a user-defined format, you can Delete it here as well.
@@ -161,45 +162,48 @@ If you are debugging a format, you can use the advance preferences to increase t
 <a id="advanced-settings"></a>
 # Advanced Settings
 
-There are a few preferences that are intended for debugging purposes or for very advanced users only. These are hidden, but can be activated by holding down the Option key while pulling down the cTiVo menu and selecting Adv Preferences (alternatively Option-Cmd-Comma). 
+There are a few preferences that are intended for debugging purposes or for very advanced users only. These are in the Advanced Preferences screen. 
 
 ![](Images/cTivoAdvancedPreferencesScreen.png)
 
-### Debug Levels
-
-This will increase the level of detail written to the Console log from tracking None to Verbose for all modules. As "verbose" is indeed very verbose, you can also set the debug level separately for each of the major modules in the program at the bottom of this screen. This would mainly be of use while reading the source code or under the direction of someone helping you debug a problem. See (Logging)[Troubleshooting.md#Logging] for more information. Note if you have a problem during startup, you can hold down Control and Option during launch to change all modules to Verbose. As operating in Verbose mode all the time is not recommended, cTiVo will automatically switch from Verbose to Major unless you hold down Control-Option during startup.
-
-### Disable Drag to Select in UI
-
-Mac OS has an inconsistency of what "click on a filename and then drag across multiple files" means.  This can either mean "drag the first file", or "select multiple files". Our default is the latter, but you can change it with this option.
+### Delete from TiVo after download
+If you view your TiVo as a collection device, and then watch your shows on another system (such as AppleTV through iTunes, or Plex), then this option will tell cTiVo to automatically delete all shows after they have been successfully downloaded. (Agreed that there is nothing particularly advanced about this option, but dangerous if that's not what you want to happen.)
 
 ### Don't Delete tmp Files
 
 During its processing, cTiVo creates several intermediate files, which are deleted upon completion. The video files are typically in the download directory, and the others (sub-program log files, etc) are in the /tmp/cTiVo/ directory. For debugging purposes, this option lets you turn off the automatic deletion. Setting this option can burn up your hard drive space very quickly, so be sure to disable after debugging!
 
-### Download Retries
-
-If cTiVo encounters a failure (network not available, encoder problem, etc), it will retry automatically. This option lets you change the number of times it retries before giving up entirely; default is 3. Note that zero retries means try the main time then give up, so 1 attempt.
-
 ### Don't use memory buffer for downloads
 
 For performance reasons, cTiVo will normally download the TiVo file into memory rather than writing it to a temporary file. Sometimes for debugging purposes, it's convenient to have it write these files directly to disk, and this option enables that.
 
-### TiVo Refresh Rate
-
-How often (in minutes) should cTiVo check the Now Playing list of your TiVos. Default is 0, which means 4 hours for TiVos capable of RPC and 15 minutes for older TiVos (Premiere, HD or older).
-
 ### Opt-out of Crashlytics reporting
 
-If cTiVo crashes, it will report where in the program that occurred on the next startup, unless this option is checked. In addition, cTiVo anonymously reports success/failure rates for different Formats.
+If cTiVo crashes, it will report to us where in the program that occurred on the next startup, unless this option is checked. In addition, cTiVo reports success/failure rates for different Formats. This information is reported anoanonymously and helps us fix any problems, but you can opt-opt here if you choose.
+
+### Download Retries
+
+If cTiVo encounters a failure (network not available, encoder problem, etc), it will retry automatically. This option lets you change the number of times it retries before giving up entirely; default is 3. Note that zero retries means try the main time then give up, so 1 attempt.
+
+### Concurrent Encoders
+
+This controls how many simultaneous download processes we will launch. Note that regardless of this setting, each TiVo will only transfer one show over the network at a time. However, as encoding generally takes much longer than transferring, the number of encoders tends to be the limiting factor. Default is 2.
+
+### TiVo Refresh Rate
+
+How often (in minutes) should cTiVo check the Now Playing list of your TiVos. Default is 0, which means 4 hours for TiVos capable of RPC, and 15 minutes for older TiVos (Premiere, HD or older).
 
 ### Decode With:
 
-The .tivo files are encrypted with your Media Access Key (MAK), which is why cTiVo needs that key to download your shows. The old program "tivodecode" doesn't handle Transport Stream at all. Two new programs, `tivodecode-ng` and `TivoLibre`, do handle that as well as the H.264 compression format. So there is now a pull-down in Advance Preferences to choose which decryption to use. There is an alternative, `TiVoLibre`, which may handle more cases, but requires Java runtime to be installed on your Mac, which Apple no longer recommends.  If you don't have Java, TivoLibre will be disabled.
+The .tivo files we download are encrypted with your Media Access Key (MAK), which is why cTiVo needs that key to convert your shows. The old program "tivodecode" doesn't handle Transport Stream at all. Two new programs, `tivodecode-ng` and `TivoLibre`, do handle that as well as the H.264 compression format. So there is now a pull-down in Advance Preferences to choose which decryption to use. We recommend `tivodecode-ng`; the alternative, `TiVoLibre` may handle more cases, but requires Java runtime to be installed on your Mac, which Apple no longer recommends.  If you don't have Java, TivoLibre will be disabled in the menu.
 
 ### Temporary Files Directory
 
-While the video files are stored in the download directory, during processing many other files are stored in a working directory. By default this is in /tmp/ctivo, and is emptied as each transaction is finished and when cTiVo starts up. You can change this directory here.
+While the video files are stored in the download directory, during processing many other files are stored in a working directory. By default this is in the user's tem, and is emptied as each transaction is finished and when cTiVo starts up. As these files can be large, you can change this directory here. 
+
+### Filename Template
+
+This lets you control exactly how to name video files after they are downloaded. See [Filename Templates](#filename-templates)
 
 ### View TVDB Statistics
 
@@ -209,11 +213,16 @@ Displays the results of theTVDB lookups since cTiVo has started, or since an Emp
 
 Empty Caches erases the caches stored in the program and reloads the information contained. The two caches are theTVDB information, the RPC information, and the detailed XML loaded from the TiVo for each show. Be warned that if you have hundreds of shows on your TiVos, this will generate a lot of network traffic. If you think something is wrong with the information being displayed, this might be useful, but more important reason for this command is to reset theTVDB statistics to go directly to the source rather than using the cache. See [theTVDB](#TheTVDB) below for more information.
 
-## TheTVDB
+### Master Debug Level and Module Debug Levels
+This will increase the level of detail written to the Console log from tracking None to Verbose for all modules. As "verbose" is indeed very verbose, you can also set the debug level separately for each of the major modules in the program at the bottom of this screen. This would mainly be of use while reading the source code or under the direction of someone helping you debug a problem. See [Logging](Troubleshooting.md#logging) for more information.
+
+Note if you have a problem during startup, you can hold down Control and Option during launch to change all modules to Verbose. As operating in Verbose mode all the time is not recommended, cTiVo will automatically switch from Verbose to Major unless you hold down Control-Option during startup.  
+
+# TheTVDB
 
 For some reason, TiVo stopped filling in the season/episode information on many shows, but does provide it through the RPC mechanism. Sometimes this information is inaccurate, and if you prefer theTVDB's season/episode information, you can check the box in Preferences.and we will look up an episode to fill in.
 
-Fair warning: the following paragraphs on how this all works may be more information that you want!
+Fair warning: the following paragraphs on how this all works is way more information that you may want!
 
 There are several steps involved here, and as theTVDB is fan-maintained, the process is not always successful. TiVo used to license show information from the Chicago Tribune Media Services company Zap2It. This information is organized by Episode IDs, which look like EPnnnnnnnnmmmm, where the N's are 8 digits representing a series ID, and the 4 M's specify the episode within that series. However with the transition to Rovi data, this EpisodeID has changed and is no longer compatible with theTVDB.
 
@@ -263,21 +272,20 @@ There are two buttons relevant to this process in the Advance Preferences window
         };
     }
 ````
-For those series, episodes that weren't found or mismatched, a URL is provided to go to theTVDB and update their information if appropriate. Note that  huge controversies have erupted about how to number seasons and episodes, so just because TiVo is providing one set of information doesn't necessarily mean that theTVDB is incorrect or will take kindly to being changed. See their forums for more context. On the other hand, series that are missing episodes or lacking information at all are probably good candidates to fix in the central database for the benefit of all.
 
-### Module Debug Levels
-The remaining controls let you set debug levels for each individual module.  See [Logging](Troubleshooting.md#logging) for more information.
+For those series where episodes weren't found or mismatched, a URL is provided to go to theTVDB and update their information if appropriate. Note that huge controversies have erupted about how to number seasons and episodes, so just because TiVo is providing one set of information doesn't necessarily mean that theTVDB is incorrect or will take kindly to being changed. See their forums for more context. On the other hand, series that are missing episodes or lacking information at all are probably good candidates to fix in the central database for the benefit of all.
 
 # Advanced Subscriptions
 
-For the basics of subscriptions, see [SubscriptionsSubscriptions). Manual subscriptions are actually implemented using standard Regular expressions, which you can enter by hand. Regular expressions are quite complicated, and a description of how the work is beyond the scope of this document. The offical syntax is at [ICU syntax](http://userguide.icu-project.org/strings/regexp). 
+For the basics of subscriptions, see [Subscriptions](Subscriptions). Under the covers, manual subscriptions are actually implemented using standard Regular expressions, which you can enter by hand. Regular expressions are quite complicated, and a description of how the work is way beyond the scope of this document. The offical syntax is at [ICU syntax](http://userguide.icu-project.org/strings/regexp). 
 
-As an example, if you want all shows beginning with House and you just entered House, you would get Warehouse 13 as well. Instead you could enter ^House, which would match House, House Hunters International, but not Warehouse 13.
+As an example, if you want all shows beginning with "House" and you just entered "House", you would get "Warehouse 13" shows as well. Instead, add the `^` (meaning "beginning of string") as `^House`, which would match "House" or "House Hunters International", but not "Warehouse 13".
 
-If you want the subscription table to look a little better, you can add <Display Name> after the regex and it will display that string rather than the regex used.  So, you might use ^House<All House shows> in the example above. 
+If you want the subscription table to look a little better, you can add `<Display Name>` after the regex and it will display that string rather than the regex used.  So, if you only want "House", you might use ^House$<All House shows> which is what a manual subscription does. 
 
-As another example, the shortcut ALL to download all recorded shows is implemented with .*\<\<\<ALL SHOWS>>>, so dot-star will matches all series, and it will display as \<\<ALL SHOWS>> in the list.
+As another example, the shortcut ALL to download all recorded shows is implemented with `.*<<<ALL SHOWS>>>`, so the dot-star will match all recordings, and it will display as `<<ALL SHOWS>>` in the list.
 
+<a id="filename-templates"></a>
 # Filename Templates
 
 By default, cTiVo will save the downloaded files as `SeriesName- EpisodeTitle.ext`; for example, `The Big Bang Theory- The Hofstadter Insufficiency.mp4`. However, for some environments, a different filename format might be desired. For example, Plex likes to see filenames like `The Big Bang Theory - S07E01 - The Hofstadter Insufficiency.mp4`.
@@ -408,10 +416,7 @@ Beyond the Normal level, the logs are primarily intended as a guide to which par
 
 There are a few options that are not presented in the user interface. This choice is based on not many people choosing this option OR not much testing being done. These options are subject to being removed at any time, particularly if any support problems emerge. To set these, use the OS X `defaults` command in Terminal, e.g. `defaults write com.cTiVo.ctivo MaxNumberEncoders 3`, then use `defaults read com.cTiVo.ctivo` to lock them in.
 
-* UpdateIntervalMinutes* - How many minutes to wait between TiVo refreshes; 0 means "no automatic refreshes, including at startup"; default is 15
-* MaxNumberEncoders* - Maximum number of simultaneous encoders (to limit cpu usage); default is 2
 * MaxProgressDelay* - How long to wait between status updates before declaring an encoder has crashed in seconds; default is 120
 * ThumbnailsDirectory* - Where to look for artwork thumbnails; default is either `<download directory>` or `<download directory>/thumbnails`; delete entirely to restore to default
 * iTunesContentID* - If set to 1, cTiVo will mark shows' "ContentID" in iTunes using the episode number. This has the benefit of merging HD/SD versions of a single show into one entry in iTunes. One warning is that there is a small statistical chance of two shows mapping onto the same contentID, which means that only one will appear in iTunes. The other video will still exist, but will be masked by the first one in iTunes UI.
-* ThumbnailsDirectory* - Where to look for artwork thumbnails; default is either `<download directory>` or `<download directory>/thumbnails`; delete entirely to restore to default
 * AllowDups* - If set to YES, cTiVo will allow multiple Downloads for the same Show. For example, if you wanted to use a high-res Format for your TV and a low-res Format for your phone. Not a vast amount of testing has been done on this, but let us know if you run into any problems.

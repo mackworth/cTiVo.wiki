@@ -11,7 +11,7 @@ In this document, we describe the following parts of cTiVo operation:
 
 First you need to give cTiVo permission to talk to your TiVos; see our [Installation](Installation) instructions.
 
-When you start cTiVo, you'll see three tables. The top table lists all the shows available on your TiVo. The middle table lists the shows being transferred to your Mac (called the download queue). The bottom table will list any series that you are "subscribed" to: cTiVo will automatically download any new shows of these series as soon as they are recorded.
+When you start cTiVo, you'll see three tables. The top table lists all the shows available on your TiVo, the Now Playing table. The middle table lists the shows being transferred to your Mac (also called the download queue). The bottom table will list any series that you are "subscribed" to: cTiVo will automatically download any new shows of these series as soon as they are finished recording.
 
 To use, just drag one or more shows from the top table to either the download or subscription lists. 
 
@@ -40,14 +40,15 @@ Shows will start downloading immediately; although as the shows are quite large,
 ## Menu Items
 
 ![](Images/cTiVoFileMenu.png)
-- **File>Play Video** (available when a downloaded show is selected) launches your system's video player, usually QuickTime Player to watch the show.
-- **File>Show in Finder** (available when a downloaded show is selected) will select that show in the Finder for you.
+- **File>Play Video** (available when a show that has been downloaded is selected) launches your system's video player, usually QuickTime Player to watch the show.
+- **File>Show in Finder** (available when a show that has been downloaded is selected) will locate that show in the Finder for you. 
 - **File>Pause/Resume Queue** will pause or resume further processing of the queue. A big red "Paused" will appear when the queue is not running to warn you that nothing is currently happening. If any show is active, you will have the choice of finishing the current job, or stopping it immediately for later restart. You'll get the same choice upon Quitting as well.
-- **File>Refresh TiVo** lets you immediately reload the show list from the TiVo to see if there's any new ones. (Otherwise, it's on a 15-minute refresh rate). If you have more than one, you can refresh all or just one.
-- **File>Import/Export Formats** lets you create a small text file describing your custom format. This can be used to share formats with others.
+- **File>Refresh TiVo** lets you immediately reload the show list from the TiVo to see if there's any new ones. (Otherwise, it's on a 4 hour refresh rate; see [Advanced Topics](Advanced-Topics#advanced-settings). If you have more than one TiVo, you can refresh all or just one.
+- **File>Export/Import Formats** lets you create a small text file describing your custom format. This can be used to share formats with others.
 
 ![](Images/cTiVoEditMenu.png)
-- **Edit>Delete From TiVo** will remove currently selected show from your TiVo (usually used after you've downloaded it successfully).
+- **Edit>Delete From TiVo** will remove currently selected show from your TiVo (usually used after you've downloaded it successfully). (Only available from Now Playing table)
+- **Edit>Remove From Queue** will remove currently selected download from the queue, whether it is new, active or completed. (Only available from Download table)
 - **Edit>Stop Recording** will stop TiVo recording a show. Only avallable when selecting a currently recording show.
 - **Edit>Clear Completed History** (Cmd-E) will remove the records for all completed downloads from your download table, successful or not.
 - **Edit>Edit TiVos** lets you add/edit TiVos manually. Normally, cTiVo discovers TiVos on the local network automatically using a network technology called [Bonjour](http://www.apple.com/support/bonjour/). If you need to enter a TiVo address manually or wish to access TiVo's remotely, you'll need to enter their information here.
