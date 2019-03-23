@@ -9,7 +9,7 @@ The two most important configuration parameters are on top of the screen: the vi
 
 Many other options are available in *cTiVo>Preferences*, and the *Options* menu lets you change several of these quickly.
 
-![](Images/cTiVoOptionsMenu.png)
+<img src="Images/cTiVoOptionsMenu.png" width="225">
 
 These are presented in two main groups: the first controls which shows are displayed in the Now Playing table, the second controls the Recording options, which apply to each individual download:
 
@@ -33,7 +33,7 @@ These options change the behavior of new downloads. Metadata is the information 
 
 ### Settings in Preferences screen
 
-![](Images/cTiVoPreferenceScreen.png)
+<img src="Images/cTiVoPreferenceScreen.png" width="581">
 
 In addition to replicating the ones from the Options menu above, you have these additional options. The left hand side has general program behavior, the right-hand side controls what happens during downloads.
 #### General Behavior

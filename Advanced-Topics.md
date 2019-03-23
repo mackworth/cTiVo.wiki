@@ -49,7 +49,7 @@ Especiallly if you use these facilities, consider giving back to theTVDB and the
 
 Normally, cTiVo discovers TiVos on the local network automatically using a network technology called BonJour. Normally this will work fine, but if you need to enter a TiVo address manually or wish to access your TiVos remotely, you'll need to enter their information here. Simply use the Edit>Edit Manual TiVos menu item. This will show any TiVos you've previously seen or entered. Use the + button to add a new one, or the - button to delete one. If you'd like to temporarily delete one, just uncheck the "Enabled" button. You can get the TiVo's current local IP address from its Networks and Settings screen, although this may change over time, especially when your TiVo is restarted. For the local network, you should always use the ports provided (80/443/1413).  You can also enable or disable any TiVo here, as well as set its Media Access Key.
 
-![](Images/cTiVoManualTivosScreen.png)
+<img src="Images/cTiVoManualTivosScreen.png" width="570">
 
 Interestingly, you may also be able to use cTiVo remotely, although this can take considerable network ability and patience.  Patience both in the sense of trial and error as well as in the upload bandwidth available on your connection to the Internet. You will need to set your router to pass external accesses on certain ports on your main IP address through to your TiVo. As you may be doing this for other devices as well, we also let you adjust the ports cTiVo uses to match whatever port mapping you're doing in your router.  If you didn't understand this paragraph so far, then you probably shouldn't be doing this.
 
@@ -83,7 +83,7 @@ Note that whether this violates your terms of service with your cable company, T
 Cable companies are transitioning from MPEG2 to the newer and more compressed MPEG4, aka H.264. The older Program Stream cannot transport a H.264 file, so cTiVo will automatically switch to Transport Stream when needed. While Transport Stream can be used for MPEG2 videos, this seems to be less reliable. Thus cTiVo tracks which channels require H.264 and will automatically switch when needed. 
 
 While this process is completely automatic, this screen allows you to see what's happening and control it if desired. These channels will get filled in as you download shows, based on whether or we see the characteristic failure of H.264 over Progressive Stream of no video, just audio in the downloaded file.
-![](Images/cTiVoChannelsScreen.png)
+<img src="Images/cTiVoChannelsScreen.png" width="562">
 
 First, you can simply turn on Transport Stream for all downloads with the control at the top.
 Generally, "√" means Yes, "-" means maybe or unknown, and "□" means No.
@@ -101,7 +101,7 @@ If you'd like us to check all your channels, then click on Test All Channels. Th
 
 If you'd like to configure a different video encoder, or provide different parameters to the built-in ones than we have configured, then you can use the Edit>Edit Formats menu item. This gives you a screen where you can configure a new encoder format, or use an existing format as a template. 
 
-![](Images/cTiVoFormatsScreen.png)
+<img src="Images/cTiVoFormatsScreen.png" width="570">")
 
 - Start by selecting the closest Format from the Formats pulldown.
 - If it's a built-in Format, **Duplicate** it to create a new one that you can modify with your new parameters. You cannot edit a built-in format without duplicating it. You could create one from scratch with **New**, but it's probably easier to modify an existing one. Obviously, if you no longer want a user-defined format, you can **Delete** it here as well.
@@ -172,7 +172,7 @@ There are a few preferences that are intended for debugging purposes or for very
 
 - **Export Metadata to pyTivo** will save the metadata in a .TXT as defined by the [pyTiVo program](http://pytivo.sourceforge.net/wiki/index.php/PyTivo) (which lets your Mac act as a TiVo server over the network). This allows the information to go on a round-trip to your TiVo. Note that this option is not required if you are using MP4 files and a recent version of pyTiVo as we now store the metadata in a compatible format within the video file.
 
-![](Images/cTivoAdvancedPreferencesScreen.png)
+<img src="Images/cTivoAdvancedPreferencesScreen.png"  width="566">
 
 ### Delete from TiVo after download
 If you view your TiVo as a collection device, and then watch your shows on another system (such as AppleTV through iTunes, or Plex), then this option will tell cTiVo to automatically delete all shows after they have been successfully downloaded. (Agreed that there is nothing particularly advanced about this option, but dangerous if that's not what you want to happen.)
