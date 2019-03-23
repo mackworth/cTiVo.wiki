@@ -26,15 +26,13 @@ Shows will start downloading immediately; although as the shows are quite large,
 - **Download Folder**: lets you can choose where the shows will be stored after being downloaded.
 - **Subscribe** and **Download** (or **Add to Queue**) buttons: do the same as dragging the shows to the respective table. Just select one or more shows and click the button.
 - **Remove from Queue** and **Unsubscribe** buttons: remove downloads or subscriptions from their respective tables. You can also use Cmd-Delete to do the same, or just drag to the trash.
-
 ## Clicking away
-
 - Double-clicking on a show in the Now Playing list at the top will open a drawer giving you more information about that show.
 - Double-clicking on a completed download will launch that video in your default video player (normally [QuickTime Player](http://www.apple.com/quicktime/)).
-- Note that you can drag/drop shows within the Downloads table to change their order, or restart a failed download.
-- Right-clicking on any show or download will give you context-sensitive commands for that show (such as Download, Delete, Subscribe, Show in Finder, Play Video)
+- Note that you can drag/drop shows within the Downloads table to change their order, or restart a completed or failed download.
+- Control-clicking on any show or download will give you context-sensitive commands for that show (such as Download, Delete, Subscribe, Show in Finder, Play Video)
 - Clicking on any column header will sort that table by that column.
-- Right-clicking on any column header will let you configure which information is available. You can also drag the dividers to control width of any column.
+- Control-clicking on any column header will let you configure which information is available. You can also drag the dividers to control width of any column.
 - Hovering over any control will give you a tool-tip with more information on that item. Hovering over any field that is too narrow to read will give you the rest of that text.
 
 ## Menu Items
@@ -45,17 +43,26 @@ Shows will start downloading immediately; although as the shows are quite large,
 - **File>Pause/Resume Queue** will pause or resume further processing of the queue. A big red "Paused" will appear when the queue is not running to warn you that nothing is currently happening. If any show is active, you will have the choice of finishing the current job, or stopping it immediately for later restart. You'll get the same choice upon Quitting as well.
 - **File>Refresh TiVo** lets you immediately reload the show list from the TiVo to see if there's any new ones. (Otherwise, it's on a 4 hour refresh rate; see [Advanced Topics](Advanced-Topics#advanced-settings). If you have more than one TiVo, you can refresh all or just one.
 - **File>Export/Import Formats** lets you create a small text file describing your custom format. This can be used to share formats with others.
+- **File>Print** shockingly, will print your list of shows.
 
 ![](Images/cTiVoEditMenu.png)
-- **Edit>Delete From TiVo** will remove currently selected show from your TiVo (usually used after you've downloaded it successfully). (Only available from Now Playing table)
-- **Edit>Remove From Queue** will remove currently selected download from the queue, whether it is new, active or completed. (Only available from Download table)
-- **Edit>Stop Recording** will stop TiVo recording a show. Only avallable when selecting a currently recording show.
+- **Edit>Copy/Paste** works to copy shows to paste into Download or Subscription table, OR to get a text version of any table into another text application. You can even edit a download/Subscripton and paste it back.
+- **Edit>Delete** will remove currently selected download or subscription from the queue, whether it is new, active or completed. (Only available on Download/Subscription tables; )
 - **Edit>Clear Completed History** (Cmd-E) will remove the records for all completed downloads from your download table, successful or not.
 - **Edit>Edit TiVos** lets you add/edit TiVos manually. Normally, cTiVo discovers TiVos on the local network automatically using a network technology called [Bonjour](http://www.apple.com/support/bonjour/). If you need to enter a TiVo address manually or wish to access TiVo's remotely, you'll need to enter their information here.
 - **Edit>Edit Channels** shows which channels have converted to Transport Stream. See [Advanced Topics](Advanced-Topics.md#Edit_Channels) for more information.
 - **Edit>Edit Formats** is for advanced users who wish to use new encoders or tune the parameters for encoders. You can also show/hide any of the factory-provided formats.
 - **Edit>New Manual Subscription** (Cmd-N) lets you create a subscription by just typing the show's name. Note that it will record any show whose name contains the text you provide here. For example, House would match House, House Hunting, and Warehouse 13. (Regular subscriptions created from an existing show have to match the entire name.) In particular, you can type ALL here to download every show your TiVo subscribes to. See [Advanced Topics](Advanced-Topics) for more information.
 - **Edit>Find** shows/hides a Find box that lets you search the list of shows for a particular text.
+
+![](Images/cTiVoTiVoMenu.png)
+- **TiVo>Play on TiVo** will immediately start playing this video on your TiVo). (Only available from Now Playing table)
+- **TiVo>Delete From TiVo** will remove currently selected show from your TiVo (usually used after you've downloaded it successfully). (Only available from Now Playing table)
+- **TiVo>Stop Recording** will stop TiVo recording a show. Only avallable when selecting a currently recording show.
+- **TiVo>Get SkipMode From TiVo** will manually launch the process of playing a SkipMode-enabled video to location its commercial points.
+- **TiVo>Reboot TiVo** will reboot the current TiVo. Only available from Remote Control window.
+- **TiVo>Show Remote Control** will display the Remote Control window.
+
 
 ## Drawer contents
 

@@ -1,6 +1,6 @@
 # Commercials
 ## How to handle Commercials with cTiVo
-While downloading shows, cTiVo can automatically Cut or Mark commercials for you. Cutting means to completely delete the commercials, shortening the video. Marking means to add chapter markers before and after the commercial breakpoints, so they can be easily skipped in whatever video player you use. If you choose to Mark or Cut shows, there are a number of issues to consider before proceeding.
+While downloading shows, cTiVo can automatically Cut or Mark commercials for you, but it must first locate the commercial breakpoints. Cutting means to completely delete the commercials, shortening the video. Marking means to add chapter markers before and after the commercial breakpoints, so they can be easily skipped in whatever video player you use. If you choose to Mark or Cut shows, there are a number of issues to consider before proceeding.
 
 ### Cut
 Accurate commercial breakpoints is obviously critical with Cutting; otherwise, parts of the show may be completely lost. Cut is only supported with Formats using ffmpeg, so Handbrake and Decrypt MP4 Formats can’t be used. Finally, the deletions occur as the file is encoded, so the breakpoints need to be available before encoding starts. On the other hand, the resulting files are smaller, and the playback experience is better as you don't have to manually skip over the commercials.
@@ -22,15 +22,15 @@ With SkipMode, TiVo marks the commercials for certain shows. As TiVo's SkipMode 
 
 If you have a supported TiVo, shows with SkipMode will have a green SKIP icon next to them in the TiVo's Now Playing list. In cTiVo, a show will have one of the following five icons next to it:
 
-![](images/SkipModeQuestion@2x.png) SkipMode breakpoints might still be coming (SkipMode-supported channel, and time hasn't expired).
+<img src="images/SkipModeQuestion@2x.png"  width="34"/> SkipMode breakpoints might still be coming (SkipMode-supported channel, and time hasn't expired).
 
-![](images/SkipModeInverted@2x.png) SkipMode breakpoints are available on your TiVo, but have to be retrieved by cTiVo, either manually or automatically. 
+<img src="images/SkipModeInverted@2x.png"  width="34"/> SkipMode breakpoints are available on your TiVo, but have to be retrieved by cTiVo, either manually or automatically. 
 
-![](images/SkipMode@2x.png) SkipMode breakpoints are fully loaded into cTiVo.
+<img src="images/SkipMode@2x.png"  width="34"/> SkipMode breakpoints are fully loaded into cTiVo.
 
-![](images/SkipModeSlash@2x.png) SkipMode breakpoints failed to load (most likely due to an incomplete recording).
+<img src="images/SkipModeSlash@2x.png"  width="34"/> SkipMode breakpoints failed to load (most likely due to an incomplete recording).
 
-![](images/SkipModeComskip@2x.png) Commercial breakpoints have been calculated by Comskip.
+<img src="images/SkipModeComskip@2x.png"  width="34"/> Commercial breakpoints have been calculated by Comskip.
 
 When SkipMode breakpoints become available, they can be automatically retrieved for shows in the Download Queue. If the SkipMode breakpoints aren't available when needed, the download will pause until they become available or until the four-hour wait time expires. To avoid interrupting your viewing, you can schedule a range of times in Preferences that's acceptable for cTiVo to take over your TiVo (see “Auto SkipMode Restricted to” in Preferences&gt;General). Furthermore, in Automatic mode, cTiVo will only retrieve SkipMode breakpoints when your TiVo is playing Live-TV (as that's the default mode for an idle TiVo). cTiVo will not interrupt a show being played back or streamed, 
 
@@ -50,36 +50,36 @@ In Preferences&gt;General&gt;Commercial&gt;Strategy, you can choose whether to u
 
 ### Frequently Asked Questions
 
-Q1.I’m using Cut for a show. Why does it pause with "Wait SkipMode" before encoding?
+Q1. I’m using Cut for a show. Why does it pause with "Wait SkipMode" before encoding?
 
-A1.The breakpoints have to be retrieved before cTiVo starts encoding, as cutting the commercials is part of the encoding process. If the breakpoints have not arrived ("?" icon), cTiVo will wait until four hours after the show ends before giving up. Once the breakpoints arrive at your TiVo (hollow icon), then cTiVo will wait indefinitely until the breakpoints are retrieved, either automatically during SkipMode window or manually with "Get SkipMode from TiVo". You can also turn off Cutting, and it will proceed without it, or turn off SkipMode and it will proceed with Comskip.
+A1. The breakpoints have to be retrieved before cTiVo starts encoding, as cutting the commercials is part of the encoding process. If the breakpoints have not arrived ("?" icon), cTiVo will wait up to four hours after the show ends before giving up. Once the breakpoints arrive at your TiVo (inverted green on white icon), then cTiVo will wait indefinitely until the breakpoints are retrieved, either automatically during SkipMode window or manually with "Get SkipMode from TiVo". You can also turn off Cutting, and it will proceed without it, or turn off SkipMode and it will proceed with Comskip.
 
-Q2.My TiVo shows SkipMode is available, but my downloads are paused with a status of "Wait SkipMode" or “Wait SkipMode (Mark)”.
+Q2. My TiVo shows that SkipMode is available, but my downloads are paused with a status of "Wait SkipMode" or “Wait SkipMode (Mark)”.
 
-A2a.Check your time window. If the SkipMode info arrived on your TiVo after the window closed, then cTiVo will wait until it opens again. Or, just select "Get SkipMode from TiVo".
+A2a. Make sure Auto SkipMode is enabled in your Preferences. Otherwise, you must manually trigger the retrieval of SkipMode from your TiVo.
+A2b. Check Auto SkipMode time window. If the SkipMode info arrived on your TiVo after the window closed, then cTiVo will wait until it opens again the next day. Or, just select "Get SkipMode from TiVo".
+A2c. Check if someone is using your TiVo! Even if SkipMode is available and is within the window, cTiVo minimizes the risk of disrupting a viewer by waiting to start until the TiVo is showing Live TV, which is when it is least likely to be being used. If the TiVo is being used to watch a recorded/streaming show or even on a menu, cTiVo waits for it to drop back into Live TV before proceeding.
 
-A2b. Check if someone is using your TiVo! Even if SkipMode is available and is within the window, cTiVo minimizes the risk of disrupting a viewer by waiting to start until the TiVo is showing Live TV, which is when it is least likely to be being used. If the TiVo is being used to watch a recorded/streaming show or even on a menu, cTiVo waits for it to drop back into Live TV before proceeding.
+Q3. Why does SkipMode not show up on TiVo for a particular episode of a show that normally has it?
 
-Q3.Why does SkipMode not show up on TiVo for a particular episode of a show that normally has it?
+A3. The ways of TiVo and SkipMode are mysterious and inexplicable. Feel free to complain to Tivo at shttp://survey.confirmit.com/wix/1/p3075425841.aspx
 
-A3.The ways of TiVo and SkipMode are mysterious and inexplicable. Feel free to complain to Tivo at shttp://survey.confirmit.com/wix/1/p3075425841.aspx
+Q4. Which is better, Comskip or SkipMode?
 
-Q4.Which is better, Comskip or SkipMode?
+A4. When available, SkipMode is better than Comskip in every way. But SkipMode isn’t available for many shows, so you’ll likely have to use both.
 
-A4.When available, SkipMode is better than Comskip in every way. But SkipMode isn’t available for many shows, so you’ll likely have to use both.
+Q5. Which is better: Mark or Cut?
 
-Q5.Which is better: Mark or Cut?
+A5. That’s harder to answer. Cut makes for smaller files and a better viewing experience when the breakpoints are perfect, but there are likely to be occasional shows where parts of the show will get lost. If that’s unacceptable, the best balance might be to use Cut with shows that use SkipMode and Mark with shows that use Comskip. If you use Cut with Comskip, it’s recommended that you keep the show on TiVo until you watch the cut version.
 
-A5.That’s harder to answer. Cut makes for smaller files and a better viewing experience when the breakpoints are perfect, but there are likely to be occasional shows where parts of the show will get lost. If that’s unacceptable, the best balance might be to use Cut with shows that use SkipMode and Mark with shows that use Comskip. If you use Cut with Comskip, it’s recommended that you keep the show on TiVo until you watch the cut version.
+Q6. How does SkipMode processing interact with downloading and encoding?
 
-Q6.How does SkipMode processing interact with downloading and encoding?
+A6. SkipMode is independent from the downloading/encoding process. If a download is paused with “Wait for SkipMode” status, other shows in the download queue will proceed with downloading, encoding, and Comskip processing. Pausing the queue does not pause SkipMode processing as it takes very little processor power.
 
-A6.SkipMode is independent from the downloading/encoding process. If a download is paused with “Wait for SkipMode” status, other shows in the download queue will proceed with downloading, encoding, and Comskip processing. Pausing the queue does not pause SkipMode processing as it takes very little processor power.
+Q7. Why isn't cTiVo allowing or waiting for SkipMode on channel XYZ?
 
-Q7.Why isn't cTiVo allowing or waiting for SkipMode on channel XYZ?
+A7. TiVo only provides SkipMode on the top 20 channels. The list is at https://www.tivo.com/popup/skipmode-channels . On the other hand, if cTiVo does see SkipMode on another channel, it will remember it (this also handles ABC, CBS, etc affiliates). You can manually enable/disable a SkipMode channel in Preferences&gt;Channels.
 
-A7.TiVo only provides SkipMode on the top 20 channels. The list is at https://www.tivo.com/popup/skipmode-channels . On the other hand, if cTiVo does see SkipMode on another channel, it will remember it (this also handles ABC, CBS, etc affiliates). You can manually enable/disable a SkipMode channel in Preferences&gt;Channels.
+Q8. Something else?
 
-Q8.Something else?
-
-A8.Ask us at https://github.com/dscottbuch/cTiVo/issues
+A8. Ask us at https://github.com/dscottbuch/cTiVo/issues

@@ -1,8 +1,6 @@
 # Advanced Topics
 ## Configuration options designed for advanced users
 
-This document is to cover some interesting topics, but is really for advanced users only.
-
 - [Artwork](#artwork)
 - [Manual TiVos](#manual-tivos)
 - [Edit Channels](#edit-channels)
@@ -16,9 +14,13 @@ This document is to cover some interesting topics, but is really for advanced us
 
 # Artwork
 
-For MPEG files (.MPG, .MP4, .MOV, or .M4V), cTiVo can embed a still picture inside the file to represent it in Finder, iTunes, iOS devices, or other players that understand this standard. First (default case), you can choose the same image used by your TiVo to represent the show; this will be a series-wide image downloaded directly  from your TiVo. Secondly, you can choose fan-generated art from theTVDB.com website (although this is dependent on the series/episode/movie being in the database). With this option, you can then choose either episode-specific, season-specific, or series-wide artwork.
+For MPEG files (.MPG, .MP4, .MOV, or .M4V), cTiVo can embed a still picture inside the file to represent it in Finder, iTunes, iOS devices, or other players that understand this standard. 
 
-Third, you can manually add artwork directly to an episode. With the "Art" column enabled in the Now Playing Table, just drag your preferred artwork on top of any existing (or blank) artwork. This will then be embedded in any downloads of that show. cTiVo will even update any pre-existing downloads with that image. You can similarly remove any artwork (manually added or automatic) by dragging the image to the Trash. If manual, this will delete the matching image file from disk and from any existing downloads.
+First (default case), you can choose the same image used by your TiVo to represent the show; this will be a series-wide image downloaded directly  from your TiVo. 
+
+Secondly, you can choose fan-generated art from theTVDB.com website (although this is dependent on the series/episode/movie being in the database). With this option, you can then choose either episode-specific, season-specific, or series-wide artwork.
+
+Thirdly, you can manually add artwork directly to an episode. With the "Art" column enabled in the Now Playing Table, just drag your preferred artwork on top of any existing (or blank) artwork. This will then be embedded in any downloads of that show. cTiVo will even update any pre-existing downloads with that image. You can similarly remove any artwork (manually added or automatic) by dragging the image to the Trash. If manual, this will delete the matching image file from disk and from any existing downloads.
 
 Finally, you can store artwork in your download folder, but the filename has to be in a very specific syntax. Note that this is the mechanism that the drag/drop ability uses; it simply creates a file in the appropriate location.
 
@@ -45,7 +47,7 @@ Especiallly if you use these facilities, consider giving back to theTVDB and the
 
 # Manual TiVos
 
-Normally, cTiVo discovers TiVos on the local network automatically using a network technology called BonJour. Normally this will work fine, but if you need to enter a TiVo address manually or wish to access your TiVos remotely, you'll need to enter their information here. Simply use the Edit>Edit Manual TiVos menu item. This will show any TiVos you've previously seen or entered. Use the + button to add a new one, or the - button to delete one. If you'd like to temporarily delete one, just uncheck the "Enabled" button. You can get the TiVo's current local IP address from its Networks and Settings screen, although this may change over time, especially when your TiVo is restarted. For the local network, you should always use the ports provided (80/443/1413)
+Normally, cTiVo discovers TiVos on the local network automatically using a network technology called BonJour. Normally this will work fine, but if you need to enter a TiVo address manually or wish to access your TiVos remotely, you'll need to enter their information here. Simply use the Edit>Edit Manual TiVos menu item. This will show any TiVos you've previously seen or entered. Use the + button to add a new one, or the - button to delete one. If you'd like to temporarily delete one, just uncheck the "Enabled" button. You can get the TiVo's current local IP address from its Networks and Settings screen, although this may change over time, especially when your TiVo is restarted. For the local network, you should always use the ports provided (80/443/1413).  You can also enable or disable any TiVo here, as well as set its Media Access Key.
 
 ![](Images/cTiVoManualTivosScreen.png)
 
@@ -78,14 +80,18 @@ Note that whether this violates your terms of service with your cable company, T
 
 # Edit Channels
 
-With the transition to H.264 by many cable companies, TiVo requires the use of Transport Stream to download an H.264 video. While Transport Stream can also be used for MPEG2 videos, this seems to be less reliable. Thus cTiVo tracks which channels seem to require H.264. While this process is automatic, this screen allows you to see what's happening and control it if desired.  These channels will get filled in as you download shows, based on whether or we see the characteristic failure of H.264 over Progressive Stream of no video, just audio in the downloaded file.
+Cable companies are transitioning from MPEG2 to the newer and more compressed MPEG4, aka H.264. The older Program Stream cannot transport a H.264 file, so cTiVo will automatically switch to Transport Stream when needed. While Transport Stream can be used for MPEG2 videos, this seems to be less reliable. Thus cTiVo tracks which channels require H.264 and will automatically switch when needed. 
+
+While this process is completely automatic, this screen allows you to see what's happening and control it if desired. These channels will get filled in as you download shows, based on whether or we see the characteristic failure of H.264 over Progressive Stream of no video, just audio in the downloaded file.
 ![](Images/cTiVoChannelsScreen.png)
 
 First, you can simply turn on Transport Stream for all downloads with the control at the top.
+Generally, "√" means Yes, "-" means maybe or unknown, and "□" means No.
 
-- **Has Commercials** allows you to specify that a given channel has no commercials, so don't bother doing comskip on it (e.g. PBS)
-- **Use TS** lets you control whether to use TS or not for a given channel. √ means "use TS". - means "cTiVo chooses" based on whether we have seen H.264 or not, and blank means "don't use TS".
-- **H.264** indicates whether we've seen a channel use H.264 or not. 
+- **SkipMode?** specifies to use SkipMode on this channel. It's marked Yes when we've seen SkipMode on a channel, or it's one of TiVo's known channels.
+- **Commercials?** specifies that a given channel has no commercials, so don't bother doing comskip on it (e.g. PBS)
+- **Use TS** lets you control whether to use Transport Stream or not for a given channel. √ means "use TS". - means "cTiVo chooses" based on whether we have seen H.264 or not, and "□" means "use PS".
+- **H.264?** indicates whether we've seen a channel use H.264("√") or MPEG2 ("-") or none yet("□"). 
 
 You can manually remove channels from this list by selecting them and hitting the Minus sign at the bottom, or add one by hitting the Plus sign.  
 
@@ -97,12 +103,12 @@ If you'd like to configure a different video encoder, or provide different param
 
 ![](Images/cTiVoFormatsScreen.png)
 
-- Start by selecting the closest format from the Formats pulldown.
-- If it's a built-in format (or you wish to have two versions of your own format), Duplicate it to create a new one that you will modify with your new parameters. You cannot edit a built-in format without duplicating it. You could create one from scratch with New, but it's probably easier to modify an existing one in most cases. Obviously, if you no longer want a user-defined format, you can Delete it here as well.
-- There is a special case for Handbrake as they have so many built-in presets and you can define your own as well in their GUI (as of 12/15, you have to use a recent version, called a "nightly"). Just select any built-in Handbrake Format and pull down the preset menu on the right. This will create a new User Format with that preset, which you can then modify as you see fit.
-- All formats can either be hidden or visible in the main user interface. So if you don't have any use for many of the built-in formats, just mark them as Hide in User Interface. Similarly we hide many that are not commonly used, just uncheck that box.
+- Start by selecting the closest Format from the Formats pulldown.
+- If it's a built-in Format, **Duplicate** it to create a new one that you can modify with your new parameters. You cannot edit a built-in format without duplicating it. You could create one from scratch with **New**, but it's probably easier to modify an existing one. Obviously, if you no longer want a user-defined format, you can **Delete** it here as well.
+- There is a special case for Handbrake as they have many built-in presets, and you can even define your own as well in their GUI. Just select any built-in Handbrake Format and pull down the preset menu on the right. This will create a new User Format with that preset, which you can then modify as you see fit.
+- All formats can either be hidden or visible in the main user interface. So if you don't have any use for any of the built-in formats, just turn off **Show in User Interface**. Similarly, we hide many that are not commonly used, just check that box to use them.
 - Below the line are all the parameters available for editing. Again, built-in formats cannot be edited without Duplicating, so their parameters will be greyed out.
-- **Name of the Format** as displayed in the menu. This must be unique versus all other built-in or user formats.
+- **Name** as displayed in the menu. This must be unique versus all other built-in or user formats.
 - **File Extension for Encoded File**. cTiVo will use this to generate the filenames. Some encoders ignore an incorrect extension, and put the correct one in, which will cause problems, so be sure this is correct.
 - **Description**. This is just a short human-readable reminder of what the other options mean.
 - **Input Filename/Output Filename/Edit List Switch:** these are passed in the command line to the encoder (see [Arguments](#arguments)
@@ -163,6 +169,8 @@ If you are debugging a format, you can use the advance preferences to increase t
 # Advanced Settings
 
 There are a few preferences that are intended for debugging purposes or for very advanced users only. These are in the Advanced Preferences screen. 
+
+- **Export Metadata to pyTivo** will save the metadata in a .TXT as defined by the [pyTiVo program](http://pytivo.sourceforge.net/wiki/index.php/PyTivo) (which lets your Mac act as a TiVo server over the network). This allows the information to go on a round-trip to your TiVo. Note that this option is not required if you are using MP4 files and a recent version of pyTiVo as we now store the metadata in a compatible format within the video file.
 
 ![](Images/cTivoAdvancedPreferencesScreen.png)
 
