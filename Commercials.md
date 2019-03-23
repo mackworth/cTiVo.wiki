@@ -82,4 +82,4 @@ A7. TiVo only provides SkipMode on the top 20 channels. The list is at https://w
 
 Q8. Something else?
 
-A8. Ask us at https://github.com/dscottbuch/cTiVo/issues
+A8. Ask us at https://github.com/mackworth/cTiVo/issues
