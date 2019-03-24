@@ -22,15 +22,15 @@ With SkipMode, TiVo marks the commercials for certain shows. As TiVo's SkipMode 
 
 If you have a supported TiVo, shows with SkipMode will have a green SKIP icon next to them in the TiVo's Now Playing list. In cTiVo, a show will have one of the following five icons next to it:
 
-<img src="../Images/skipModeQuestion@2x.png" width="34"> SkipMode breakpoints might still be coming (SkipMode-supported channel, and time hasn't expired).
+<img src="Images/skipModeQuestion@2x.png" width="34"> SkipMode breakpoints might still be coming (SkipMode-supported channel, and time hasn't expired).
 
-<img src="../Images/skipModeInverted@2x.png" width="34"> SkipMode breakpoints are available on your TiVo, but have to be retrieved by cTiVo, either manually or automatically. 
+<img src="Images/skipModeInverted@2x.png" width="34"> SkipMode breakpoints are available on your TiVo, but have to be retrieved by cTiVo, either manually or automatically. 
 
-<img src="../Images/skipMode@2x.png" width="34"> SkipMode breakpoints are fully loaded into cTiVo.
+<img src="Images/skipMode@2x.png" width="34"> SkipMode breakpoints are fully loaded into cTiVo.
 
-<img src="../Images/skipModeSlash@2x.png" width="34"> SkipMode breakpoints failed to load (most likely due to an incomplete recording).
+<img src="Images/skipModeSlash@2x.png" width="34"> SkipMode breakpoints failed to load (most likely due to an incomplete recording).
 
-<img src="../Images/skipModeComskip@2x.png" width="34"> Commercial breakpoints have been calculated by Comskip.
+<img src="Images/skipModeComskip@2x.png" width="34"> Commercial breakpoints have been calculated by Comskip.
 
 When SkipMode breakpoints become available, they can be automatically retrieved for shows in the Download Queue. If the SkipMode breakpoints aren't available when needed, the download will pause until they become available or until the four-hour wait time expires. To avoid interrupting your viewing, you can schedule a range of times in Preferences that's acceptable for cTiVo to take over your TiVo (see “Auto SkipMode Restricted to” in Preferences&gt;General). Furthermore, in Automatic mode, cTiVo will only retrieve SkipMode breakpoints when your TiVo is playing Live-TV (as that's the default mode for an idle TiVo). cTiVo will not interrupt a show being played back or streamed, 
 
