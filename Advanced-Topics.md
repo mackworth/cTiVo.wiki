@@ -427,3 +427,4 @@ There are a few options that are not presented in the user interface. This choic
 * MaxProgressDelay* - How long to wait between status updates before declaring an encoder has crashed in seconds; default is 120
 * ThumbnailsDirectory* - Where to look for artwork thumbnails; default is either `<download directory>` or `<download directory>/thumbnails`; delete entirely to restore to default
 * KeepSRTs* If set to YES, will keep subtitle files (.SRT) even when included inside MP4 files.
+* TrustTVDBEpisodes* If set to YES, will override TiVo's episode numbers when they conflict with TVDB.
