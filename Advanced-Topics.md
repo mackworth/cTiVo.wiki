@@ -422,9 +422,9 @@ Beyond the Normal level, the logs are primarily intended as a guide to which par
 
 # Hidden Options
 
-There are a few options that are not presented in the user interface. This choice is based on not many people choosing this option OR not much testing being done. These options are subject to being removed at any time, particularly if any support problems emerge. To set these, use the OS X `defaults` command in Terminal, e.g. `defaults write com.cTiVo.ctivo MaxNumberEncoders 3`, then use `defaults read com.cTiVo.ctivo` to lock them in.
+There are a few options that are not presented in the user interface. This choice is based on not many people choosing this option OR not much testing being done. These options are subject to being removed at any time, particularly if any support problems emerge. To set these, use the OS X `defaults` command in Terminal, e.g. `defaults write com.cTiVo.ctivo MaxNumberEncoders 3` or `defaults write com.ctivo.ctivo KeepSRTs -bool YES`, then use `defaults read com.cTiVo.ctivo` to lock them in.
 
 * MaxProgressDelay* - How long to wait between status updates before declaring an encoder has crashed in seconds; default is 120
 * ThumbnailsDirectory* - Where to look for artwork thumbnails; default is either `<download directory>` or `<download directory>/thumbnails`; delete entirely to restore to default
-* iTunesContentID* - If set to 1, cTiVo will mark shows' "ContentID" in iTunes using the episode number. This has the benefit of merging HD/SD versions of a single show into one entry in iTunes. One warning is that there is a small statistical chance of two shows mapping onto the same contentID, which means that only one will appear in iTunes. The other video will still exist, but will be masked by the first one in iTunes UI.
-* AllowDups* - If set to YES, cTiVo will allow multiple Downloads for the same Show. For example, if you wanted to use a high-res Format for your TV and a low-res Format for your phone. Not a vast amount of testing has been done on this, but let us know if you run into any problems.
+* KeepSRTs* If set to YES, will keep subtitle files (.SRT) even when included inside MP4 files.
+* TrustTVDBEpisodes* If set to YES, will override TiVo's episode numbers when they conflict with TVDB.
