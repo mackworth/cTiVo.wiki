@@ -10,7 +10,7 @@
 - [Advanced Subscriptions ](#advanced-subscriptions)
 - [Filename Templates](#filename-templates)
 - [Pushover Integration](#pushover-integration)
-- [Post Processing hook](#post-processing)
+- [Post Processing hook](#post-processing-hook)
 - [Log Files](#log-files)
 - [Hidden Options](#hidden-options)
 
@@ -378,17 +378,16 @@ And you can put these together:
 * Colons are converted to dashes.
 * You cannot control the extension of the filename here; that is determined by the format you choose.
 
-<a id="log-files"></a>
 # Pushover Integration
 
-Pushover (pushover.net) is a real-time notification system](https://pushover.net/). Due to user requests, cTiVo will now let you know when your shows have completed. To use it, you'll have to sign up with their system, which will give you a userId. Download the attached Applescript, and save it in `~/Library/Application Scripts/com.cTiVo.cTiVo/DownloadDone.scpt` . After the first successful download, the script will ask for your Pushover userId. (While this process is admittedly a little tedious, it only has to be done once, and Pushover reports back how many people are using the service. if a lot do, then I'll include turning on the script in the UI.)
+Pushover (pushover.net) is a real-time notification system](https://pushover.net/). Due to user requests, cTiVo will now let you know when your shows have completed. To use it, you'll have to sign up with their system, which will give you a userId. Download [the Pushover AppleScript](https://github.com/mackworth/cTiVo/releases/download/3.4.3/DownloadDone.scpt), and save it in `~/Library/Application Scripts/com.cTiVo.cTiVo/DownloadDone.scpt` . After the first successful download, the script will ask for your Pushover userId. (While this process is admittedly a little tedious, it only has to be done once, and Pushover reports back how many people are using the service. if a lot do, then I'll include turning on the script in the UI.)
 
 # Post-processing Hook
 
-If you wish to do any processing on the file after download, you could use the same hook the Pushover integration uses to do any post-processing on downloaded shows you wish. Create an AppleScript file and store it at `~/Library/Application Scripts/com.cTiVo.cTiVo/DownloadDone.scpt`. Note that your AppleScript can do anything it likes, such as asking the user for information, or  calling a shell script as demonstrated in the Pushover script, which asks for userId, manipulates the image, and then creates a shell script to call curl.
+If you wish to do any processing on the file after download, you could use the same hook the Pushover integration uses to do any post-processing on downloaded shows that you wish. Create an AppleScript file and store it at `~/Library/Application Scripts/com.cTiVo.cTiVo/DownloadDone.scpt`. Note that your AppleScript can do anything it likes, such as asking the user for information, or  calling a shell script as demonstrated in the Pushover script, which asks for userId, manipulates the image, and then creates a shell script to call curl.
 
-Documentation essentially consists of looking at/modifying the Pushover script, but basically cTiVo calls a routine `downloadDone` in that file with the following parameters:
- * success = 1 if file is successful, 0, if a failed try, or -1 if final failure
+Documentation essentially consists of looking at (most likely just modifying) the Pushover script. if the DownloadDone.scpt file exists, cTiVo calls a routine `downloadDone` with the following parameters:
+ * success: 1 if file is successful, 0, if a failed try, or -1 if final failure
  * showTitle: full name of show seriesTitle - episodeTitle. e.g. `Doctor Who - Survival`
  * filePath: location of output video on disk e.g. `~/Movies/TiVoShows/Doctor Who - Survival (S26E14).mp4`
  * episode: season/episode information e.g. `S26E14`
