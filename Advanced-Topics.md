@@ -13,6 +13,7 @@
 - [Post Processing hook](#post-processing-hook)
 - [Log Files](#log-files)
 - [Hidden Options](#hidden-options)
+- [TiVo Certificates](#tivo-certificates)
 
 # Artwork
 
@@ -450,3 +451,7 @@ There are a few options that are not presented in the user interface. This choic
 * ThumbnailsDirectory* - Where to look for artwork thumbnails; default is either `<download directory>` or `<download directory>/thumbnails`; delete entirely to restore to default
 * KeepSRTs* If set to YES, will keep subtitle files (.SRT) even when included inside MP4 files.
 * TrustTVDBEpisodes* If set to YES, will override TiVo's episode numbers when they conflict with TVDB.
+
+# TiVo Certificates
+
+To enable RPC features, cTiVo needs a non-expired certificate from TiVo. Versions 3.4.4, 3.4.5, and 3.5.3 (for MacOS 10.9/10, 10.11, and 10.12 onward respectively) contain a certificate good through May 2024. In addition, these releases can be manually updated with a new certificate. Just put new files `cdata.p12` and `cdata.password` into cTiVo's Support folder for the user running cTiVo:  `~/Library/Application Support/com.ctivo.ctivo`
