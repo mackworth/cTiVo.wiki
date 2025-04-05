@@ -339,7 +339,7 @@ The keywords available, and the results for this case are:
 
 Example templates:
 cTiVo default: 
-	`[mainTitle]- [episodeTitle]         //or just a blank field`
+	`[mainTitle]- [episodeTitle]         //or just a blank field to use default`
 	==>`The Big Bang Theory- The Hofstadter Insufficiency.mp4`
 
 Plex:
@@ -360,7 +360,7 @@ Example: emulate cTiVo subdir Feature:
 
 And more!
 
-Depending on various issues, certain fields may not be available. The most obvious example is that movies don’t have season/episode information, but do have 'movieYear' information. So you can create a compound keyword, which contains one or more keywords separated by spaces as well as literal text in quotes. If ANY of the keywords included in the compound keyword are empty, then the ENTIRE compound keyword becomes empty. So, the compound keyword `[" (" SeriesEpNumber ") “]` would become `(S07E01)` for our episode above, but be omitted for a movie. Alternatively, the compound keyword `[“ (“ movieYear “ )”]` would represent `(2013)` for a movie released that year, but be omitted entirely for our episode of Big Bang, as `movieYear`would be blank.  
+Depending on various issues, certain fields may not be available. The most obvious example is that movies don’t have season/episode information, but do have 'movieYear' information. So you can create a "compound keyword", which contains one or more keywords separated by spaces as well as literal text in quotes. If ANY of the keywords included in the compound keyword are empty, then the ENTIRE compound keyword becomes empty. So, the compound keyword `[" (" SeriesEpNumber ") “]` would become `(S07E01)` for our episode above, but be omitted for a movie. Alternatively, the compound keyword `[“ (“ movieYear “ )”]` would represent `(2013)` for a movie released that year, but be omitted entirely for our episode of Big Bang, as `movieYear` would be blank. Compound keywords can be nested, with one anomaly: An empty compound keyword does NOT invalidate its parent. 
 
 Example: naming a show with either season information OR movie information, as available:
 	`[mainTitle][" (" movieYear “)"] [" (" SeriesEpNumber ") "][" - " episodeTitle]`
@@ -371,6 +371,8 @@ And you can put these together:
 	`[mainTitle / "Season " season / mainTitle " - " seriesEpNumber " - " episodeTitle]["Movies"  / mainTitle " (" movieYear ")"]`
 	==>`The Big Bang Theory/Season 07/The Big Bang Theory - S07E01 - The Hofstadter Insufficiency.mp4`
 	==>`Movies/Machete (2010)`
+
+Alternatively (see what I did there?), you can use the "OR" operator (|, aka vertical bar or pipe) between keywords. If the first keyword is empty, then it uses the second. (and so on, if you have more than two separated by |). Theoretically, these can be either simple keywords or bracketed compound keywords. (Note there is a bug in version 3.6.3 and earlier: if the first compound keyword is empty, it skips the rest anyways; if you need a fixed version, let me know [here](https://github.com/mackworth/cTiVo/issues/542).)
 
 ## A couple of final notes:
 * Capitalization is irrelevant in keywords. 
@@ -454,4 +456,33 @@ There are a few options that are not presented in the user interface. This choic
 
 # TiVo Certificates
 
-To enable RPC features, cTiVo needs a non-expired certificate from TiVo. Versions 3.4.4, 3.4.5, and 3.5.3 (for MacOS 10.9/10, 10.11, and 10.12 onward respectively) contain a certificate good through May 2024. In addition, these releases can be manually updated with a new certificate. Just put new files `cdata.p12` and `cdata.password` into cTiVo's Support folder for the user running cTiVo:  `~/Library/Application Support/com.ctivo.ctivo`
+To enable RPC features, cTiVo needs a non-expired certificate from TiVo. The TiVo RPC Certificate in all versions prior to 3.6.3 have expired as of May 2024.
+
+The TiVo RPC Certificate in all versions prior to 3.6.3 have expired as of May 2024. This prevents any RPC functions, such as Remote Control SkipMode, Play on TiVo. However, the primary cTiVo functionality, such as listing shows and downloading them) is unaffected by this expiration.
+
+For MacOS versions since Catalina (10.15), just update to [cTiVo 3.6.3](https://github.com/mackworth/cTiVo/releases/tag/3.6.3).
+
+For older OS's, cTiVo versions 3.4.5, 3.4.5, and 3.5.3 can be updated manually with a new certificate. (Versions even older than these must first be updated to one of these versions; see [compatibility list above](#compatibility).  Just put the [new files](https://github.com/mackworth/cTiVo/files/15223714/cdata.zip) `cdata.p12` and `cdata.password` into cTiVo's support folder for the user running cTiVo:  `~/Library/Application Support/com.ctivo.ctivo`
+
+Detailed steps:
+To update the certificate, download these two files [cdata.zip](https://github.com/mackworth/cTiVo/files/15223714/cdata.zip). They should auto-expand when you do, or else double-click on the zip file, and then open the folder.
+
+Then in the Finder, use Cmd-Shift-G to go to `~/Library/Application Support/com.cTivo.cTiVo`
+(Just to confirm, you should see `com.microsoft.appcenter` and `com.crashlytics` folders in the main folder).
+Drag the two individual files into the main folder.
+
+To be overly clear, don't drag the .zip file, nor the folder containing the files, and do drag into `com.cTiVo.cTiVo`, not the subfolders:
+
+```
+Application Support/
+  ...
+  com.cTiVo.cTiVo/
+     cdata.p12
+     cdata.password
+     com.crashlytics/
+     com.microsoft.appcenter/
+```
+Restart cTiVo. Check if you can (for example) see cTiVo's remote for your TiVo. If not, look in the log file for your last launch, search for `p12` and see if there's an error message. It should say:
+>Overriding default TiVo Certificate with file:///Users/USERNAME/Library/Application%20Support/com.cTiVo.cTiVo/cdata.p12
+
+The updated certificate should be good until January 2026.
