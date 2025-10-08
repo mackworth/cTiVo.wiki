@@ -28,7 +28,7 @@ These options change the behavior of new downloads. Metadata is the information 
 - **Mark Commercials** will add commercial "chapter" information to your shows, so you can easily skip over commercials in your player. 
 - **Cut Commercials** means while downloading, remove commercials from your shows entirely. 
 - **Export Captions**  extracts any captions or subtitles from the video file before encoding. If the output file is MP4-compatible, cTiVo will store the captions inside the file for a viewer to use. If it is not MP4-compatible, cTiVo will store the captions in a standardized .SRT file for your viewer to use.
-- **Add to iTunes When Complete** will launch iTunes and add the video and its metadata to your library. You can also have it automatically [sync your devices](sync-itunes-devices) after transferring a video.  See [Subscriptions](Subscriptions) for more information.
+- **Add to iTunes When Complete** will launch iTunes and add the video and its metadata to your library. See [Subscriptions](Subscriptions) for more information.
 
 
 ### Settings in Preferences screen
@@ -53,7 +53,6 @@ In addition to replicating the ones from the Options menu above, you have these 
 
 - **Add to iTunes When Complete** Will launch iTunes and add the video and its metadata to your library.
 - **Delete file after copying into iTunes** If you have enabled "Add to iTunes When Complete", and iTunes is set to copy files into its own directory, then cTiVo will normally delete the duplicate file unless you clear this option.
-- **Auto Sync iTunes devices** will ask iTunes to start a device sync after cTiVo has loaded a new show. If your devices are set to automatically load the latest videos, this will ensure that your shows are available on your devices as soon as possible.
 - **Preferred Artwork** will download images from TiVo or theTVDB website for the shows you are downloading. For much more information on this, see [Advanced Topics](Advanced-Topics.md#Artwork).
 - **Add captions to downloads**: extracts any captions or subtitles from the video file before encoding. If the output file is MP4-compatible, cTiVo will store the captions inside the file for a viewer to use. If it is not MP4-compatible, cTiVo will store the captions in a standardized .SRT file for your viewer to use.
 
