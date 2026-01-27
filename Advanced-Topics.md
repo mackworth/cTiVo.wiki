@@ -460,10 +460,10 @@ To enable RPC features, cTiVo needs a non-expired certificate from TiVo. The TiV
 
 When 3.6.5 is released, for MacOS versions since Catalina (10.15), you will be able update to [cTiVo 3.6.5](https://github.com/mackworth/cTiVo/releases/tag/3.6.5).
 
-In the meantime 3.6.4 (and for older OS's, cTiVo versions 3.4.5, 3.4.5, and 3.5.3) can be updated manually with a new certificate. (Versions even older than these must first be updated to one of these versions; see [compatibility list above](#compatibility).  Just put the [new files](https://github.com/user-attachments/files/24873033/cdata.zip) `cdata.p12` and `cdata.password` into cTiVo's support folder for the user running cTiVo:  `~/Library/Application Support/com.ctivo.ctivo`
+In the meantime 3.6.4 (and for older OS's, cTiVo versions 3.4.5, 3.4.5, and 3.5.3) can be updated manually with a new certificate. (Versions even older than these must first be updated to one of these versions; see [compatibility list above](#compatibility).  Just put the [new files](https://github.com/user-attachments/files/24873220/cdata.zip) `cdata.p12` and `cdata.password` into cTiVo's support folder for the user running cTiVo:  `~/Library/Application Support/com.ctivo.ctivo`
 
 Detailed steps:
-To update the certificate, download these two files [cdata.zip](https://github.com/user-attachments/files/24873033/cdata.zip). They should auto-expand when you do, or else double-click on the zip file, and then open the folder.
+To update the certificate, download these two files [cdata.zip](https://github.com/user-attachments/files/24873220/cdata.zip). They should auto-expand when you do, or else double-click on the zip file, and then open the folder.
 
 Then in the Finder, use Cmd-Shift-G to go to `~/Library/Application Support/com.cTivo.cTiVo`
 (Just to confirm, you should see `com.microsoft.appcenter` and `com.crashlytics` folders in the main folder).
